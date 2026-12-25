@@ -1,0 +1,8 @@
+# Folder with all papers I studied
+/manuels_etude/
+
+# Folder with datas
+/datas/
+
+# Obsidian to hide
+.obsidian/workspace.json 
